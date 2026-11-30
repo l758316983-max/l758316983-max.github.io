@@ -64,5 +64,4 @@
 
 - [iOS 與安卓下載](https://kaisendb.com/zh-hant/download/): 日服與繁中服的 App Store、Google Play 官方入口及系統要求。
 - [新區與開服](https://kaisendb.com/zh-hant/servers/): 各區服的開服公告查詢方式、選服和開局任務。
-- [MOD 與官方皮膚](https://kaisendb.com/zh-hant/download/mod/): 核對客戶端、立繪替換和官方變裝，查 iOS 與安卓應用編號。
 - [玩家論壇社群](https://kaisendb.com/zh-hant/community/): Wiki 交流群、公開討論區、配隊提問與資料反饋。

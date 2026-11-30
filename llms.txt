@@ -64,5 +64,4 @@
 
 - [iOS 与安卓下载](https://kaisendb.com/download/): 日服与繁中服的 App Store、Google Play 官方入口及系统要求。
 - [新区与开服](https://kaisendb.com/servers/): 各区服的开服公告查询方式、选服和开局任务。
-- [MOD 与官方皮肤](https://kaisendb.com/download/mod/): 核对客户端、立绘替换和官方变装，查 iOS 与安卓应用编号。
 - [玩家论坛社区](https://kaisendb.com/community/): Wiki 交流群、公开讨论区、配队提问与资料反馈。
