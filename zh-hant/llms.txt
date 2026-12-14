@@ -1,6 +1,6 @@
 # 少女迴戰 Wiki
 
-> 少女迴戰 Wiki（kaisendb.com）是日服《少女廻戦》和繁中服《少女迴戰》的玩家資料站。已收錄 533 名武將、69 個武靈軀和 15 位超凡者。查武將技能、高畫質立繪、皮膚與首發時間，瀏覽新手攻略、PVE 和 PVP 陣容推薦、武將強度榜和資源獲取。
+> 少女迴戰 Wiki（kaisendb.com）是日服《少女廻戦》和繁中服《少女迴戰》的玩家資料站。已收錄 536 名武將、69 個武靈軀和 15 位超凡者。查武將技能、高畫質立繪、皮膚與首發時間，瀏覽新手攻略、PVE 和 PVP 陣容推薦、武將強度榜和資源獲取。
 
 [簡體中文索引](https://kaisendb.com/llms.txt)
 
@@ -17,6 +17,7 @@
 - [賽博惡魔·項羽 UR+](https://kaisendb.com/zh-hant/heroes/608210): 兩服首輪招募、技能、原版動態立繪與專屬寶物三頭犬輔助機。
 - [金鞭·覺龍醒雷·神](https://kaisendb.com/zh-hant/weapons/504436): 契約武將、六星屬性與兩服召喚排期。
 - [鴻蒙·神](https://kaisendb.com/zh-hant/weapons/504441): 兩服簽到碎片、降臨技能和原版動態立繪。
+- [12 月活動、招募與聖誕預告](https://kaisendb.com/zh-hant/events/december-update/): 日服與繁中服活動差異、武將排期、寶物和素材。
 - [進擊的阿羽 · 世界旅行](https://kaisendb.com/zh-hant/events/cyber-xiangyu/): 分別核對兩服活動和招募截止時間、兌換與三件同期寶物。
 - [桃園牌數位](https://kaisendb.com/zh-hant/bonds/treasures/474/): 五件寶物的 1、6、10 星攻擊力加成與首次獎勵。
 - [三頭犬輔助機](https://kaisendb.com/zh-hant/bonds/treasures/708210/): 原始立繪第 3 次確認，第 6 次領取；各星級生命值與力量。
@@ -52,11 +53,11 @@
 - [星靈獲取方式](https://kaisendb.com/zh-hant/resources/311/): 查元寶商店、同盟商店、跨服競技商店和限時獎勵的數量與條件。
 - [星光核獲取方式](https://kaisendb.com/zh-hant/resources/310/): 查常駐商店、限時玩法與每次兌換數量。
 - [寶物圖鑑羈絆](https://kaisendb.com/zh-hant/bonds/treasures/): 寶物獲取、羈絆啟用條件、星級加成和首次獎勵。
-- [文房趣（繁中服文房趣味）](https://kaisendb.com/zh-hant/bonds/treasures/473/): 虎寶、貓毛筆、竹蜻蜓模型與任意門模型的獲取方式，以及 1、6、10 星羈絆與首次獎勵。
+- [文房趣（繁中服文房趣味）](https://kaisendb.com/zh-hant/bonds/treasures/473/): 虎寶、猫毫毛筆、竹蜻蜓模型與任意門模型的獲取方式，以及 1、6、10 星羈絆與首次獎勵。
 - [限時活動](https://kaisendb.com/zh-hant/events/): 檢視日服和繁中服活動規則、獎勵和兌換。
 - [暗夜之影／午夜魅影](https://kaisendb.com/zh-hant/events/dark-shadow/): 兩服 2026 年 11 月彈珠活動，含武將碎片、活躍、兌換和限時禮包。
 - [偷拍攝像機](https://kaisendb.com/zh-hant/bonds/treasures/700934/): 完成活躍任務、達到彈珠累計發射檔位，或用活動獎券兌換碎片。
-- [高定高跟鞋](https://kaisendb.com/zh-hant/bonds/treasures/700935/): 在活動特賣頁獲得紀念禮盒Ⅱ後，可自選高定高跟鞋本體。
+- [高訂高跟鞋](https://kaisendb.com/zh-hant/bonds/treasures/700935/): 在活動特賣頁獲得紀念禮盒Ⅱ後，可自選高訂高跟鞋本體。
 - [水果手機](https://kaisendb.com/zh-hant/bonds/treasures/703680/): 在武將原始立繪中點選手機領取本體，專屬碎片可在活動兌換店獲得。
 - [登入送 2024 連抽](https://kaisendb.com/zh-hant/events/anniversary-2024/): 繁中服 2024 年兩週年活動、重生服、五虎上將自選與當前資格核對方式。
 
