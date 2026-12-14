@@ -40,7 +40,7 @@
 - [角色圖鑑與養成攻略導航](https://kaisendb.com/zh-hant/guides/): 對照小元 UR+ 的兩服首發日期與出處，查日服星靈商店、星海套養成和陣容攻略。
 - [新手遊玩必看](https://kaisendb.com/zh-hant/beginner/): 開局順序、主線與等級解鎖、五日任務與獎勵。
 - [陣容搭配](https://kaisendb.com/zh-hant/teams/): PVE、PVP 陣容及武將搭配。
-- [武將強度榜](https://kaisendb.com/zh-hant/teams/loadouts/): SS 檔與 S 檔武將、入榜技能、上陣條件和評價來源。
+- [武將強度榜](https://kaisendb.com/zh-hant/teams/loadouts/): 原版武將 PVP、PVE 分檔，綜合 SS、S 評級與技能依據。
 - [誓約與婚嫁](https://kaisendb.com/zh-hant/marriage/): 夢中春日的等級門檻、花嫁武將、婚戒婚紗與誓約歷程。
 - [裝備攻略](https://kaisendb.com/zh-hant/equipment/): 星海套獲取、升階材料和裝備大師。
 - [提升戰力](https://kaisendb.com/zh-hant/power/): 前期、中期和後期的培養路線。
