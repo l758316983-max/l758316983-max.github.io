@@ -2,13 +2,18 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url><loc>https://kaisendb.com/zh-hant/</loc><lastmod>2026-11-24</lastmod><image:image><image:loc>https://kaisendb.com/images/nuwa-full.webp</image:loc></image:image></url>
   <url><loc>https://kaisendb.com/zh-hant/apocalypse/</loc></url>
-  <url><loc>https://kaisendb.com/zh-hant/art-library/</loc><lastmod>2026-11-24</lastmod><image:image><image:loc>https://kaisendb.com/images/december-11/608220/original.webp</image:loc></image:image><image:image><image:loc>https://kaisendb.com/images/december-11/60115401/original.webp</image:loc></image:image><image:image><image:loc>https://kaisendb.com/images/xiaoyuan/skin.webp</image:loc></image:image></url>
+  <url><loc>https://kaisendb.com/zh-hant/art-library/</loc><lastmod>2026-11-24</lastmod><image:image><image:loc>https://kaisendb.com/images/december-25/603700/original.webp</image:loc></image:image><image:image><image:loc>https://kaisendb.com/images/december-11/60115401/original.webp</image:loc></image:image></url>
   <url><loc>https://kaisendb.com/zh-hant/beginner/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://kaisendb.com/zh-hant/bonds/</loc></url>
   <url><loc>https://kaisendb.com/zh-hant/bonds/treasures/</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://kaisendb.com/zh-hant/bonds/treasures/473/</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://kaisendb.com/zh-hant/bonds/treasures/474/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://kaisendb.com/zh-hant/bonds/treasures/475/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://kaisendb.com/zh-hant/bonds/treasures/476/</loc><lastmod>2026-11-26</lastmod></url>
+  <url><loc>https://kaisendb.com/zh-hant/bonds/treasures/477/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://kaisendb.com/zh-hant/bonds/treasures/478/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://kaisendb.com/zh-hant/bonds/treasures/479/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://kaisendb.com/zh-hant/bonds/treasures/480/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://kaisendb.com/zh-hant/bonds/treasures/700934/</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://kaisendb.com/zh-hant/bonds/treasures/700935/</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://kaisendb.com/zh-hant/bonds/treasures/700936/</loc><lastmod>2026-11-26</lastmod></url>
@@ -21,12 +26,40 @@
   <url><loc>https://kaisendb.com/zh-hant/bonds/treasures/700945/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://kaisendb.com/zh-hant/bonds/treasures/700946/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://kaisendb.com/zh-hant/bonds/treasures/700947/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://kaisendb.com/zh-hant/bonds/treasures/700948/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://kaisendb.com/zh-hant/bonds/treasures/700949/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://kaisendb.com/zh-hant/bonds/treasures/700950/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://kaisendb.com/zh-hant/bonds/treasures/700951/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://kaisendb.com/zh-hant/bonds/treasures/700952/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://kaisendb.com/zh-hant/bonds/treasures/700953/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://kaisendb.com/zh-hant/bonds/treasures/700954/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://kaisendb.com/zh-hant/bonds/treasures/700955/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://kaisendb.com/zh-hant/bonds/treasures/700956/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://kaisendb.com/zh-hant/bonds/treasures/700957/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://kaisendb.com/zh-hant/bonds/treasures/700958/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://kaisendb.com/zh-hant/bonds/treasures/700959/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://kaisendb.com/zh-hant/bonds/treasures/700960/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://kaisendb.com/zh-hant/bonds/treasures/700961/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://kaisendb.com/zh-hant/bonds/treasures/700962/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://kaisendb.com/zh-hant/bonds/treasures/700963/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://kaisendb.com/zh-hant/bonds/treasures/700964/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://kaisendb.com/zh-hant/bonds/treasures/700965/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://kaisendb.com/zh-hant/bonds/treasures/700966/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://kaisendb.com/zh-hant/bonds/treasures/700967/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://kaisendb.com/zh-hant/bonds/treasures/700968/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://kaisendb.com/zh-hant/bonds/treasures/700969/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://kaisendb.com/zh-hant/bonds/treasures/700971/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://kaisendb.com/zh-hant/bonds/treasures/700972/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://kaisendb.com/zh-hant/bonds/treasures/700975/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://kaisendb.com/zh-hant/bonds/treasures/701154/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://kaisendb.com/zh-hant/bonds/treasures/703680/</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://kaisendb.com/zh-hant/bonds/treasures/703690/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://kaisendb.com/zh-hant/bonds/treasures/703700/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://kaisendb.com/zh-hant/bonds/treasures/708200/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://kaisendb.com/zh-hant/bonds/treasures/708210/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://kaisendb.com/zh-hant/bonds/treasures/708220/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://kaisendb.com/zh-hant/bonds/treasures/708230/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://kaisendb.com/zh-hant/bonds/treasures/708240/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://kaisendb.com/zh-hant/community/</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://kaisendb.com/zh-hant/courtyard/</loc></url>
   <url><loc>https://kaisendb.com/zh-hant/download/</loc><lastmod>2026-11-30</lastmod></url>
@@ -38,7 +71,7 @@
   <url><loc>https://kaisendb.com/zh-hant/events/anniversary-2024/</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://kaisendb.com/zh-hant/events/cyber-xiangyu/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://kaisendb.com/zh-hant/events/dark-shadow/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://kaisendb.com/zh-hant/events/december-update/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://kaisendb.com/zh-hant/events/december-update/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://kaisendb.com/zh-hant/events/sinking-fish/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://kaisendb.com/zh-hant/guides/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://kaisendb.com/zh-hant/guides/bonuses/</loc><lastmod>2026-12-14</lastmod></url>
@@ -478,7 +511,8 @@
   <url><loc>https://kaisendb.com/zh-hant/heroes/603660</loc><lastmod>2026-11-19</lastmod><image:image><image:loc>https://kaisendb.com/art-library/illustrations/herocard_taiyinxingjun01.webp</image:loc></image:image></url>
   <url><loc>https://kaisendb.com/zh-hant/heroes/603670</loc><lastmod>2026-11-19</lastmod><image:image><image:loc>https://kaisendb.com/art-library/illustrations/herocard_dixin01.webp</image:loc></image:image></url>
   <url><loc>https://kaisendb.com/zh-hant/heroes/603680</loc><lastmod>2026-11-20</lastmod><image:image><image:loc>https://kaisendb.com/images/ghost-return/original.webp</image:loc></image:image></url>
-  <url><loc>https://kaisendb.com/zh-hant/heroes/603690</loc><lastmod>2026-12-11</lastmod><image:image><image:loc>https://kaisendb.com/images/december-11/603690/original.webp</image:loc></image:image></url>
+  <url><loc>https://kaisendb.com/zh-hant/heroes/603690</loc><lastmod>2026-12-25</lastmod><image:image><image:loc>https://kaisendb.com/images/december-25/603690/original.webp</image:loc></image:image></url>
+  <url><loc>https://kaisendb.com/zh-hant/heroes/603700</loc><lastmod>2026-12-25</lastmod><image:image><image:loc>https://kaisendb.com/images/december-25/603700/original.webp</image:loc></image:image></url>
   <url><loc>https://kaisendb.com/zh-hant/heroes/608010</loc><lastmod>2026-11-19</lastmod><image:image><image:loc>https://kaisendb.com/art-library/illustrations/herocard_qitiandashengdudu01.webp</image:loc></image:image></url>
   <url><loc>https://kaisendb.com/zh-hant/heroes/608020</loc><lastmod>2026-11-19</lastmod><image:image><image:loc>https://kaisendb.com/art-library/illustrations/herocard_santanhaihuidashennezha01.webp</image:loc></image:image><image:image><image:loc>https://kaisendb.com/images/character-details/3f73295530ff7465.webp</image:loc></image:image></url>
   <url><loc>https://kaisendb.com/zh-hant/heroes/608030</loc><lastmod>2026-11-19</lastmod><image:image><image:loc>https://kaisendb.com/art-library/illustrations/herocard_erlangxianshengzhenjunayu01.webp</image:loc></image:image></url>
@@ -501,6 +535,8 @@
   <url><loc>https://kaisendb.com/zh-hant/heroes/608200</loc><lastmod>2026-12-11</lastmod><image:image><image:loc>https://kaisendb.com/images/zhaojun/original.webp</image:loc></image:image></url>
   <url><loc>https://kaisendb.com/zh-hant/heroes/608210</loc><lastmod>2026-12-11</lastmod><image:image><image:loc>https://kaisendb.com/images/xiangyu/original.webp</image:loc></image:image></url>
   <url><loc>https://kaisendb.com/zh-hant/heroes/608220</loc><lastmod>2026-12-11</lastmod><image:image><image:loc>https://kaisendb.com/images/december-11/608220/original.webp</image:loc></image:image></url>
+  <url><loc>https://kaisendb.com/zh-hant/heroes/608230</loc><lastmod>2026-12-25</lastmod><image:image><image:loc>https://kaisendb.com/images/december-25/608230/original.webp</image:loc></image:image></url>
+  <url><loc>https://kaisendb.com/zh-hant/heroes/608240</loc><lastmod>2026-12-25</lastmod><image:image><image:loc>https://kaisendb.com/images/december-25/608240/original.webp</image:loc></image:image></url>
   <url><loc>https://kaisendb.com/zh-hant/heroes/609010</loc><lastmod>2026-11-19</lastmod><image:image><image:loc>https://kaisendb.com/art-library/illustrations/herocard_huangjindang01.webp</image:loc></image:image></url>
   <url><loc>https://kaisendb.com/zh-hant/heroes/609020</loc><lastmod>2026-11-19</lastmod><image:image><image:loc>https://kaisendb.com/art-library/illustrations/herocard_xinnian01.webp</image:loc></image:image></url>
   <url><loc>https://kaisendb.com/zh-hant/heroes/609030</loc><lastmod>2026-11-19</lastmod><image:image><image:loc>https://kaisendb.com/art-library/illustrations/herocard_huangjinjinwei01.webp</image:loc></image:image></url>
@@ -689,4 +725,7 @@
   <url><loc>https://kaisendb.com/zh-hant/weapons/504431</loc><image:image><image:loc>https://kaisendb.com/art-library/motions/9fc6f50c56a9e26f.webp</image:loc></image:image></url>
   <url><loc>https://kaisendb.com/zh-hant/weapons/504436</loc><lastmod>2026-11-28</lastmod><image:image><image:loc>https://kaisendb.com/images/december-weapons/whip.webp</image:loc></image:image></url>
   <url><loc>https://kaisendb.com/zh-hant/weapons/504441</loc><lastmod>2026-11-28</lastmod><image:image><image:loc>https://kaisendb.com/images/december-weapons/hongmeng.webp</image:loc></image:image></url>
+  <url><loc>https://kaisendb.com/zh-hant/weapons/504446</loc><lastmod>2026-12-25</lastmod><image:image><image:loc>https://kaisendb.com/images/december-25/504446/original.webp</image:loc></image:image></url>
+  <url><loc>https://kaisendb.com/zh-hant/weapons/504451</loc><lastmod>2026-12-25</lastmod><image:image><image:loc>https://kaisendb.com/images/december-25/504451/original.webp</image:loc></image:image></url>
+  <url><loc>https://kaisendb.com/zh-hant/weapons/504456</loc><lastmod>2026-12-25</lastmod><image:image><image:loc>https://kaisendb.com/images/december-25/504456/original.webp</image:loc></image:image></url>
 </urlset>
